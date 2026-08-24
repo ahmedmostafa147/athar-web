@@ -1,0 +1,66 @@
+{
+  "sections": [
+    {
+      "title": "الوضوء",
+      "clips": [
+        {
+          "id": "hKQ7penl5RI",
+          "title": "تعليم الوضوء الصحيح وصفته وكيف أتوضأ؟ وأخطاء في الوضوء",
+          "subtitle": "الشيخ حكيم",
+          "url": "https://www.youtube.com/watch?v=hKQ7penl5RI",
+          "thumbnail": "https://i.ytimg.com/vi/hKQ7penl5RI/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "title": "الصلاة",
+      "clips": [
+        {
+          "id": "UKTBpf1VexE",
+          "title": "Ta3lim Salat تعليم الصلاة والوضوء بالصوت والصورة - تعليم الصلاة للمبتدئين",
+          "subtitle": "Quizzes Edu",
+          "url": "https://www.youtube.com/watch?v=UKTBpf1VexE",
+          "thumbnail": "https://i.ytimg.com/vi/UKTBpf1VexE/hqdefault.jpg"
+        },
+        {
+          "id": "5432ciPds2M",
+          "title": "تعليم الصلاة | كيفية الصلاة الصحيحة من التكبير إلى التسليم | صلاة الفجر",
+          "subtitle": "MY Baby",
+          "url": "https://www.youtube.com/watch?v=5432ciPds2M",
+          "thumbnail": "https://i.ytimg.com/vi/5432ciPds2M/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "title": "القرآن والتجويد",
+      "clips": [
+        {
+          "id": "tIxpSbCe3nM",
+          "title": "تعليم التجويد | سورة الإخلاص",
+          "subtitle": "quran.yaseen",
+          "url": "https://www.youtube.com/watch?v=tIxpSbCe3nM",
+          "thumbnail": "https://i.ytimg.com/vi/tIxpSbCe3nM/hqdefault.jpg"
+        },
+        {
+          "id": "sLGJnPpaf6M",
+          "title": "التقاء الساكنين - الدورة المكثفة في شرح أحكام التجويد",
+          "subtitle": "معلم التجويد |  Teacher of Tajweed",
+          "url": "https://www.youtube.com/watch?v=sLGJnPpaf6M",
+          "thumbnail": "https://i.ytimg.com/vi/sLGJnPpaf6M/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "title": "قصص الأنبياء والصحابة",
+      "clips": [
+        {
+          "id": "channel/UCVAJrJqe-mmZgiH4pskA_gQ",
+          "title": "جوان حمو",
+          "subtitle": "قناة على يوتيوب",
+          "url": "https://www.youtube.com/channel/UCVAJrJqe-mmZgiH4pskA_gQ",
+          "thumbnail": "https://yt3.googleusercontent.com/x3NtXmGFIBuwDqud6OhS4C4jwSVJNGcU2_gc9F-d4luJtNR-qD27jXLfzuW85EyynFBYAdQbzQ=s900-c-k-c0x00ffffff-no-rj"
+        }
+      ]
+    }
+  ]
+}
