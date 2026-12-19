@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://api.github.com; img-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>دعم أثر</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<style>
+  main { max-width: 440px; margin: 0 auto; padding: 32px 16px; display: grid; gap: 20px; }
+  h1 { font-size: 1.4rem; }
+  .card { padding: 24px; }
+  .total { font-size: 2.4rem; font-weight: 800; color: var(--accent-gold); line-height: 1.4; }
+  .muted { color: var(--text-secondary); font-size: .9rem; }
+  progress { width: 100%; height: 10px; accent-color: var(--primary-soft); margin-top: 12px; }
+  label { display: block; margin-bottom: 8px; }
+  input { width: 100%; padding: 14px; font: inherit; font-size: 1.2rem; color: var(--text-primary); background: var(--surface-dark); border: 1px solid var(--divider-dark); border-radius: 12px; }
+  .btn { width: 100%; margin-top: 12px; }
+  .btn:disabled { opacity: .5; cursor: default; }
+  :focus-visible { outline: 2px solid var(--primary-soft); outline-offset: 2px; }
+  #status { min-height: 1.8em; margin-top: 12px; }
+  ol { padding-inline-start: 20px; margin: 12px 0; line-height: 2; }
+  a { color: var(--primary-soft); text-decoration: underline; }
+  .link { background: none; border: 0; color: var(--text-secondary); font: inherit; font-size: .9rem; text-decoration: underline; cursor: pointer; padding: 8px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>دعم أثر</h1>
+  <section class="card">
+    <div class="muted" id="month">المبلغ الحالي</div>
+    <div class="total" id="total">…</div>
+    <progress id="bar" max="1" value="0" aria-label="نسبة الهدف"></progress>
+  </section>
+
+  <form class="card" id="setup" hidden>
+    <strong>أول مرة بس: مفتاح الصفحة</strong>
+    <ol>
+      <li><a target="_blank" rel="noopener" href="https://github.com/settings/personal-access-tokens/new?name=athar-support&amp;description=Athar+support+page&amp;expires_in=365&amp;actions=write">افتح صفحة المفتاح على GitHub</a></li>
+      <li>في Repository access اختار Only select repositories ثم <span dir="ltr">athar-mushaf-fonts</span></li>
+      <li>في Permissions اتأكد إن Actions على Read and write</li>
+      <li>دوس Generate token وانسخه والصقه هنا</li>
+    </ol>
+    <label for="token">المفتاح</label>
+    <input id="token" type="password" dir="ltr" autocomplete="off" required>
+    <button class="btn btn-primary">احفظ على الجهاز ده</button>
+  </form>
+
+  <form class="card" id="add" hidden>
+    <label for="amount">المبلغ بالجنيه</label>
+    <input id="amount" inputmode="numeric" autocomplete="off" placeholder="100" required>
+    <button class="btn btn-primary" value="1">زوّد المبلغ</button>
+    <button class="btn btn-secondary" value="-1">انقص (لو غلطت)</button>
+  </form>
+  <p id="status" role="status" aria-live="polite"></p>
+  <button class="link" id="forget" hidden>امسح المفتاح من الجهاز ده</button>
+</main>
+<script src="js/support-admin.js"></script>
+</body>
+</html>
